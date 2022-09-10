@@ -1,0 +1,1 @@
+The continent of Esora consists of 4 countries along with the "Western Nations".
